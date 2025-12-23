@@ -1,0 +1,7 @@
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\bin\Debug\ConsoleApp4iliatoptoro.exe.config
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\bin\Debug\ConsoleApp4iliatoptoro.exe
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\bin\Debug\ConsoleApp4iliatoptoro.pdb
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\obj\Debug\ConsoleApp4iliatoptoro.csproj.AssemblyReference.cache
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\obj\Debug\ConsoleApp4iliatoptoro.csproj.CoreCompileInputs.cache
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\obj\Debug\ConsoleApp4iliatoptoro.exe
+C:\52\ConsoleApp4iliatoptoro\ConsoleApp4iliatoptoro\obj\Debug\ConsoleApp4iliatoptoro.pdb
